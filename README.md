@@ -11,7 +11,6 @@ It allows employees to ask natural-language questions about internal company pol
 1.4  Google Drive API – for document storage and real-time updates  
 
 2.  Features
-
 2.1  Automatic document ingestion from Google Drive  
 2.2  Chunking and embedding of document text using Gemini embeddings  
 2.3  Semantic retrieval of relevant content via Pinecone  
@@ -19,7 +18,6 @@ It allows employees to ask natural-language questions about internal company pol
 2.5  Memory buffer for maintaining chat context  
 
 3.  Setup Instructions
-
 3.1  Set up Google Cloud and enable Vertex AI API
 3.2  Get your Google AI API key (for Gemini)
 3.3  Create a Pinecone index named `rag-2`
